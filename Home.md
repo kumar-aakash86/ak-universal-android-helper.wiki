@@ -1,0 +1,7 @@
+# Welcome to the ak-universal-android-helper wiki!
+
+This library helps you to reduce the number of code you write in everyday usage. It contains many useful short methods to do the repetitive works.
+
+Current Version contains following features:
+1. Custom Detailed Log Messages
+2. Device Stats Check

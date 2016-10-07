@@ -18,5 +18,6 @@ Syntax
 
 Here **getClass()** will converted to the current class name for easy debugging, in addition of this you can pass an section or tag with log (this parameter can be null) & finally pass your exception.
 
-It will display the error log with complete class name with line number & exception, as following
-'ak.andro.app.akuhsampleapp.samples.LogMessagesActivity LOG ERROR (45):java.lang.ClassNotFoundException: This is a sample class not found exception'
+It will display the error log with complete class name with line number & exception, as following  
+
+`ak.andro.app.akuhsampleapp.samples.LogMessagesActivity LOG ERROR (45):java.lang.ClassNotFoundException: This is a sample class not found exception`

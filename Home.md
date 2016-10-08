@@ -6,3 +6,4 @@ Current Version contains following features:
 
 1. Custom Detailed Log Messages
 2. Device Stats Check
+3.

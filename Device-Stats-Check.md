@@ -2,4 +2,4 @@ AKUAH helps you to identity device specific info & device other status like Netw
 
 
 For Network availability use
->DeviceStatsFunctions.IsNetworkAvailable(mContext)
+    DeviceStatsFunctions.IsNetworkAvailable(mContext)

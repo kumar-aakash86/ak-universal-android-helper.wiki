@@ -1,5 +1,17 @@
 ``AKUAH helps you to identity device specific info & device other status like Network availability, GPS Module availability, Gyroscope availability, Front Camera availability etc.
 
 
-For Network availability use
-    DeviceStatsFunctions.IsNetworkAvailable(mContext)
+Check Network availability     
+`DeviceStatsFunctions.IsNetworkAvailable(mContext)`
+    
+    
+Check GPS Module available in device    
+`DeviceStatsFunctions.IsGPSModuleAvailable(mContext)`
+    
+    
+Check Gyroscope Module available in device    
+`DeviceStatsFunctions.IsGyroscopeAvailable(mContext)`
+    
+    
+Check Front Camera available in device    
+`DeviceStatsFunctions.IsFrontCameraAvailable(mContext)`

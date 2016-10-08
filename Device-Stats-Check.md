@@ -2,16 +2,22 @@
 
 
 **Check Network availability**     
-`DeviceStatsFunctions.IsNetworkAvailable(mContext)`
-    
-    
+```
+DeviceStatsFunctions.IsNetworkAvailable(mContext)
+```
 **Check GPS Module available in device**    
-`DeviceStatsFunctions.IsGPSModuleAvailable(mContext)`
-    
-    
+```
+DeviceStatsFunctions.IsGPSModuleAvailable(mContext)
+``` 
 **Check Gyroscope Module available in device**   
-`DeviceStatsFunctions.IsGyroscopeAvailable(mContext)`
-    
-    
+```
+DeviceStatsFunctions.IsGyroscopeAvailable(mContext)
+```    
 **Check Front Camera available in device**   
-`DeviceStatsFunctions.IsFrontCameraAvailable(mContext)`
+```
+DeviceStatsFunctions.IsFrontCameraAvailable(mContext)
+```
+    
+
+***
+# MORE OPTIONS COMING SOON

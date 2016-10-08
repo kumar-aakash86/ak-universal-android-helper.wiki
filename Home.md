@@ -5,5 +5,5 @@ This library helps you to reduce the number of code you write in everyday usage.
 Current Version contains following features:
 
 1. Custom Detailed Log Messages
-2. Device Stats Check
-3.
+2. Device Stats Check    
+3. Alerts and Notifications

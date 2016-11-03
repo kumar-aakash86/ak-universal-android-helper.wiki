@@ -29,3 +29,7 @@ You can pass any color you like in this snackbar
 ```
 SnackFunctions.ShowSnackbar(mActivity, "This is custom snackbar", Color.argb(alpha, red, green, blue));
 ```
+
+
+***
+# MORE OPTIONS COMING SOON

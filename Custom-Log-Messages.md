@@ -12,7 +12,7 @@ Like this
 It provides a more simple & clean solution for the logging. For example above given error will written as  
 `AKLogFunctions.ErrorMessage(getClass(), "LOG ERROR", ex);`
 
-Syntax  
+**Syntax  **
 `AKLogFunctions.ErrorMessage(Class cls, @Nullable String section, Exception e);`
 
 
@@ -24,11 +24,24 @@ It will display the error log with complete class name with line number & except
 
 
 
-You can use AKLogFunctions for exception as
-`//e stands for exception
-AKLogFunctions.ErrorMessage(getClass(), "LOG ERROR", e); 
-AKLogFunctions.DebugMessage(getClass(), "LOG DEBUG", e);
-AKLogFunctions.InfoMessage(getClass(), "LOG INFO", e);
-AKLogFunctions.WarnMessage(getClass(), "LOG WARNING", e);
-AKLogFunctions.VerboseMessage(getClass(), "LOG VERBOSE", e);`
+You can use AKLogFunctions for exception as    
+
+
+    //e stands for exception    
+    AKLogFunctions.ErrorMessage(getClass(), "LOG ERROR", e);    
+    AKLogFunctions.DebugMessage(getClass(), "LOG DEBUG", e);    
+    AKLogFunctions.InfoMessage(getClass(), "LOG INFO", e);
+    AKLogFunctions.WarnMessage(getClass(), "LOG WARNING", e);
+    AKLogFunctions.VerboseMessage(getClass(), "LOG VERBOSE", e);
+
+ 
+Or you can use AKLogFunctions for custom string log messages as    
+
+
+    AKLogFunctions.ErrorMessage(getClass(), "LOG ERROR", "THIS IS ERROR MESSAGE");    
+    AKLogFunctions.DebugMessage(getClass(), "LOG DEBUG", "THIS IS DEBUG MESSAGE");        
+    AKLogFunctions.InfoMessage(getClass(), "LOG INFO", "THIS IS INFO MESSAGE");    
+    AKLogFunctions.WarnMessage(getClass(), "LOG WARNING", "THIS IS WARNING MESSAGE");    
+    AKLogFunctions.VerboseMessage(getClass(), "LOG VERBOSE", "THIS IS VERBOSE MESSAGE");    
+
 

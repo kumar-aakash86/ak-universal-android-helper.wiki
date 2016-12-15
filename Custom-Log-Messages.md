@@ -10,10 +10,10 @@ Like this
   
 **AKUAH** provides a simple solution for this logging with more detailed solution. 
 It provides a more simple & clean solution for the logging. For example above given error will written as  
-`LogFunctions.ErrorMessage(getClass(), "LOG ERROR", ex);`
+`AKLogFunctions.ErrorMessage(getClass(), "LOG ERROR", ex);`
 
 Syntax  
-`LogFunctions.ErrorMessage(Class cls, @Nullable String section, Exception e);`
+`AKLogFunctions.ErrorMessage(Class cls, @Nullable String section, Exception e);`
 
 
 Here **getClass()** will converted to the current class name for easy debugging, in addition of this you can pass an section or tag with log (this parameter can be null) & finally pass your exception.
@@ -21,3 +21,14 @@ Here **getClass()** will converted to the current class name for easy debugging,
 It will display the error log with complete class name with line number & exception, as following  
 
 `ak.andro.app.akuhsampleapp.samples.LogMessagesActivity LOG ERROR (45):java.lang.ClassNotFoundException: This is a sample class not found exception`
+
+
+
+You can use AKLogFunctions for exception as
+`//e stands for exception
+AKLogFunctions.ErrorMessage(getClass(), "LOG ERROR", e); 
+AKLogFunctions.DebugMessage(getClass(), "LOG DEBUG", e);
+AKLogFunctions.InfoMessage(getClass(), "LOG INFO", e);
+AKLogFunctions.WarnMessage(getClass(), "LOG WARNING", e);
+AKLogFunctions.VerboseMessage(getClass(), "LOG VERBOSE", e);`
+

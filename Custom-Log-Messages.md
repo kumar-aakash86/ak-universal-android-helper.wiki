@@ -12,7 +12,7 @@ Like this
 It provides a more simple & clean solution for the logging. For example above given error will written as  
 `AKLogFunctions.ErrorMessage(getClass(), "LOG ERROR", ex);`
 
-**Syntax  **
+**Syntax**
 `AKLogFunctions.ErrorMessage(Class cls, @Nullable String section, Exception e);`
 
 

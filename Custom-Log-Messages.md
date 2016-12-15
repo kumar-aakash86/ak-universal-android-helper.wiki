@@ -52,5 +52,7 @@ Or you can use AKLogFunctions for custom string log messages as
 From version 0.11 you can now enable/disable all log message from Library Setup inside application class.    
 
     AKUniversalConfiguration.Builder config = new AKUniversalConfiguration.Builder(mContext);
-    config.EnagleLogMessages(true);   //Set this false to stop showing all messages
+    //Set this false to stop showing all messages 
+    //DEFAULT VALUE IS TRUE
+    config.EnagleLogMessages(true);   
     AKUniversalHelper.getInstance().init(config.build());

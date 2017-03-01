@@ -49,7 +49,7 @@ Or you can use AKLogFunctions for custom string log messages as
 
 **ADVANCE IMPLEMENTATION**    
 
-From version 0.11 you can now enable/disable all log message from Library Setup inside application class.    
+From version 0.11 you can now enable/disable all log message from Library Setup inside application class. This made setting the builder in your application class is necessary for using log.    
 
     AKUniversalConfiguration.Builder config = new AKUniversalConfiguration.Builder(mContext);
     //Set this false to stop showing all messages 

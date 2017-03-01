@@ -11,19 +11,19 @@ There are more ways available to set font on your controls.
   
 Set directly on view:
 ```
-AKTextUtilities.setTypeFace(mContext, "fonts/OpenSans-Light.ttf", my_button);
+AKTextUtilities.setTypeFace(mActivity, "fonts/OpenSans-Light.ttf", my_button);
 ```
 Here "my_button" is the button we are setting our font on.
 
 
 Set by id inside a container view:
 ```
-AKTextUtilities.setTypeFace(mContext, "fonts/OpenSans-Light.ttf", my_container, R.id.my_edittext);
+AKTextUtilities.setTypeFace(mActivity, "fonts/OpenSans-Light.ttf", my_container, R.id.my_edittext);
 ```
 
 Set font on multiple views with single statement:
 ```
-AKTextUtilities.setTypeFace(mContext, "fonts/OpenSans-Light.ttf", R.id.textview_1, R.id.textview_2, R.id.textview_3);
-AKTextUtilities.setTypeFace(mContext, "fonts/OpenSans-Light.ttf", button_1, button_2, edittext_1);
+AKTextUtilities.setTypeFace(mActivity, "fonts/OpenSans-Light.ttf", R.id.textview_1, R.id.textview_2, R.id.textview_3);
+AKTextUtilities.setTypeFace(mActivity, "fonts/OpenSans-Light.ttf", button_1, button_2, edittext_1);
 ```
 **AKUAH** provides variable args feature in these two format. You can either pass multiple ids or multiple views to set their fonts in a single statement.

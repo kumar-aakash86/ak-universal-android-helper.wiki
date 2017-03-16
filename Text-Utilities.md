@@ -64,8 +64,13 @@ textStyler.setClickListener(new TextClicker() {
         }, "click");
 textStyler.applyStyle(tv_styling_text);
 ```
-Set the click listener on text with text to click on & apply text to click on. Here TextView shows up with `User can click here`, in which `click` word in clickable by user.
-
+Set the click listener on text with text to click on & apply text to click on. Here TextView shows up with `User can click here`, in which `click` word in clickable by user.    
+    
+You can set link text underline on/off & link color with following methods.
+```
+textStyler.setLinkUnderline(true);             // Enable/Disable link underline (default is true)
+textStyler.setLinkColor(Color.RED);            // Set link text color (default is blue)
+```
 
 # Advance Note
 **Variable Args Feature**

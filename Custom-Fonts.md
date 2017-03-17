@@ -9,19 +9,19 @@ This will set the font to the textview with the id "R.id.textview_1".
 There are more ways available to set font on your controls.  
   
   
-Set directly on view:
+**Set directly on view**
 ```
 AKTextUtilities.setTypeFace(mActivity, "fonts/OpenSans-Light.ttf", my_button);
 ```
 Here "my_button" is the button we are setting our font on.
 
 
-Set by id inside a container view:
+**Set by id inside a container view**
 ```
 AKTextUtilities.setTypeFace(mActivity, "fonts/OpenSans-Light.ttf", my_container, R.id.my_edittext);
 ```
 
-Set font on multiple views with single statement:
+**Set font on multiple views with single statement**
 ```
 AKTextUtilities.setTypeFace(mActivity, "fonts/OpenSans-Light.ttf", R.id.textview_1, R.id.textview_2, R.id.textview_3);
 AKTextUtilities.setTypeFace(mActivity, "fonts/OpenSans-Light.ttf", button_1, button_2, edittext_1);

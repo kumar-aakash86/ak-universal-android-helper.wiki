@@ -47,7 +47,7 @@ Or you can use AKLogFunctions for custom string log messages as
     AKLogFunctions.VerboseMessage(getClass(), "LOG VERBOSE", "THIS IS VERBOSE MESSAGE");    
 
 
-**ADVANCE IMPLEMENTATION**    
+## ADVANCE IMPLEMENTATION   
 
 From version 0.11 you can now enable/disable all log message from Library Setup inside application class. This made setting the builder in your application class is necessary for using log.    
 

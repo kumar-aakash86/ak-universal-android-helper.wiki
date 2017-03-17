@@ -73,13 +73,13 @@ textStyler.setLinkColor(Color.RED);            // Set link text color (default i
 ```
 
 # Advance Note
-**Variable Args Feature**
+**Variable Args Feature**    
 All of these function of `AKTextUtilities.TextStyler` supports variable args feature. Means you can pass multiple text in the single line in any of these function. For Example
 ```
 textStyler.setUnderline("this", "that");          //This is set underline below both this & that text
 ```
 
-**Customizable Match Exactly**
+**Customizable Match Exactly**    
 If you need to apply `doMatchExactly` as true on one style & as false on another style. You can do that by calling `doMatchExactly` before different styles. For Example
 ```
 textStyler.doMatchExactly(false);           // Do not match exact text

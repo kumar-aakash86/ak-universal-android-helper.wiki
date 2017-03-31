@@ -6,10 +6,10 @@ This library helps you to reduce the number of code you write in everyday usage.
 
 This library contains following features:
 
-1. Custom Detailed Log Messages
-2. Device Stats Check    
-3. Alerts and Notifications
-4. Custom Fonts
-5. Date Formats
-6. Shake Detection
-7. Advance Text Formatting
+1. [Custom Log Messages](https://github.com/kumar-aakash86/ak-universal-android-helper/wiki/Custom-Log-Messages)
+2. [Device Stats Check](https://github.com/kumar-aakash86/ak-universal-android-helper/wiki/Device-Stats-Check)    
+3. [Alerts & Notifications](https://github.com/kumar-aakash86/ak-universal-android-helper/wiki/Alerts-&-Notifications)
+4. [Custom Fonts](https://github.com/kumar-aakash86/ak-universal-android-helper/wiki/Custom-Fonts)
+5. [Date Formats](https://github.com/kumar-aakash86/ak-universal-android-helper/wiki/Date-Formats)
+6. [Action & Events (Shake Detection)](https://github.com/kumar-aakash86/ak-universal-android-helper/wiki/Action-&-Events)
+7. [Advance Text Formatting](https://github.com/kumar-aakash86/ak-universal-android-helper/wiki/Text-Utilities)

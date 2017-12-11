@@ -38,7 +38,7 @@ Result : In 3 days
 ```
 Return days in readable format for past dates.
 
-Some date formats to use:
+Some date formats to use:    
 11/02/2017  -  dd/MM/yyyy    
-11-Feb-2017 -  dd-MMM-yyyy
-2017-12-11T08:24:14Z - yyyy-MM-dd'T'HH:mm:ss'Z'
+11-Feb-2017 -  dd-MMM-yyyy    
+2017-12-11T08:24:14Z - yyyy-MM-dd'T'HH:mm:ss'Z'    

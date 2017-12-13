@@ -2,7 +2,7 @@
 
 This library helps you to reduce the number of code you write in everyday usage. It contains many useful short methods to do the repetitive works.
 
-`Current version is 0.15`
+`Current version is 1.1.0`
 
 This library contains following features:
 

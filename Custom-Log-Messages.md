@@ -56,3 +56,30 @@ From version 0.11 you can now enable/disable all log message from Library Setup 
     //DEFAULT VALUE IS TRUE
     config.EnagleLogMessages(true);   
     AKUniversalHelper.getInstance().init(config.build());
+
+
+***
+    
+    
+## SAVE & MAIL LOGS    
+From version 1.1.0, you can save logs in temp memory of mobile. This log can be mailed with inner feedback mail. You have to setup mail code yourself & call function to attach log with your mail object.
+
+Enable log to save in temp memory by passing true in **Builder config** object.    
+    
+    AKUniversalConfiguration.Builder config = new AKUniversalConfiguration.Builder(mContext);
+    //  Set this false to stop showing all messages 
+    config.EnagleLogMessages(true);   //  DEFAULT VALUE IS TRUE    
+    
+    //  ENABLE SAVING LOG IN TEMP MEMORY    
+    config.SaveLogMessages(false);    //  DEFAULT VALUE IS FALSE
+    AKUniversalHelper.getInstance().init(config.build());     
+    
+    
+To send mail with this saved log, simply create your mail intent object & call **AKLogFunctions.AttachLogFile** function to attach log file with this mail intent object.
+    
+    Intent emailIntent = new Intent(Intent.ACTION_SEND);    
+    ...
+    //  THIS WILL ATTACH SAVED LOG IN FILE FORMAT TO THIS EMAIL INTENT
+    AKLogFunctions.AttachLogFile(mContext, emailIntent);    
+    
+That's it, now execute this intent to start mail composer & you can see the attached file with mail.

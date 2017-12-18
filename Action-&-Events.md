@@ -36,4 +36,18 @@ To detect shake event do the following
     protected void onPause() {
         super.onPause();
         AKActionEvents.StopListening();
-    }
+    }    
+    
+    
+
+**CUSTOM SHAKE THRESHOLD**    
+From version 1.1.1, you can now setup custom shake threshold for your application. Just add SHAKE THRESHOLD GRAVITY in you applicsation when setting up the listener.
+        
+    // ADD THRESHOLD VALUE IN LISTENER
+    // DEFAULT VALUE IS 5.7f
+    AKActionEvents.SetShakeListener(mActivity, 20f, new AKShakeListener() {
+        @Override
+        public void shakeDetected(boolean shaked) {
+            Toast.makeText(mActivity, (shaked ? "DEVICE SHOOK" : "SHAKE FINISHED"), Toast.LENGTH_LONG).show();
+        }
+    });

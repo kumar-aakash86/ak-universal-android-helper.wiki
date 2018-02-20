@@ -68,3 +68,5 @@ result will be
 _note - All values are the total values in respective manner. To get the exact output in "day hour minute second" format please see example.
 ```    
     
+   
+There are some contants added inside **AKDateUtilities** class to help you in calculating the date time. These are _SECONDS_IN_MILLIS_, _MINUTES_IN_MILLIES_, _HOURS_IN_MILLIES_ & _DAYS_IN_MILLIES_.

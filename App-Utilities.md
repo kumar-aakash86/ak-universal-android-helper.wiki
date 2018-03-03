@@ -28,4 +28,4 @@
         }
     });    
     
-_If you are not getting any response. Please check you logcat for any potential error message._
+_If you are not getting any response in OnUpdateCallback(). Please check your logcat for any potential error message._

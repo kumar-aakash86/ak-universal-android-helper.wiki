@@ -46,7 +46,7 @@ Following are the values for Rating Dialog
 | Section        | resource_key           | value type | default value  |
 | ------------- |:-------------:| :-----:| :-----:|
 | Rating Dialog Title      | rating_title | string | "Do you like this app ?" |
-| Rating Dialog Message    | rating_message      | string |  "Like to share a feedback to this app ?" |
+| Rating Dialog Message    | rating_message      | string |  "Like to share a feedback on play store ?" |
 | Update Now Button        | rating_btn_accept      | string |   "Yeah" |
 | Ask Later Button         | rating_btn_later       | string |   "Later" |
 | Don't Show Again Button        | rating_btn_cancel      | string |   "Never" |

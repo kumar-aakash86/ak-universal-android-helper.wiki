@@ -28,4 +28,33 @@
         }
     });    
     
-_If you are not getting any response in OnUpdateCallback(). Please check your logcat for any potential error message._
+_If you are not getting any response in OnUpdateCallback(). Please check your logcat for any potential error message._    
+    
+
+***
+    
+    
+# Ask For Rating
+You can use *AKUAH* to ask users for ratings.    
+Just add call for **ShowRatingDialog**    
+    
+
+    AKRatings.ShowRatingDialog(mContext);    
+    
+Following are the values for Rating Dialog    
+
+| Section        | resource_key           | value type | default value  |
+| ------------- |:-------------:| :-----:| :-----:|
+| Rating Dialog Title      | rating_title | string | "Do you like this app ?" |
+| Rating Dialog Message    | rating_message      | string |  "Like to share a feedback to this app ?" |
+| Update Now Button        | rating_btn_accept      | string |   "Yeah" |
+| Ask Later Button         | rating_btn_later       | string |   "Later" |
+| Don't Show Again Button        | rating_btn_cancel      | string |   "Never" |
+| Show dialog on every        | rating_after_every      | integer |   5 |
+    
+**rating_after_every** value is used to compare the app starting count to show rating dialog. Change it as per your need.    
+To change labels & value use add resource in your _string.xml_ using the given resource_key.    
+    
+
+***
+

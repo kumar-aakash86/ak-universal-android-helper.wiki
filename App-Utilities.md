@@ -26,4 +26,6 @@
         public void onUpdateFound(boolean foundUpdate) {
             Toast.makeText(mActivity, (foundUpdate ? "Update available" : "No update found"), Toast.LENGTH_SHORT).show();
         }
-    });
+    });    
+    
+_If you are not getting any response. Please check you logcat for any potential error message._
